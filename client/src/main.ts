@@ -129,10 +129,15 @@ class ApiService {
     return this.http.get<ChatMessage[]>(`/api/conversations/${id}/messages`);
   }
 
+  // FIXED: Backend expects "question", not "content".
   sendConversationMessage(id: number, content: string) {
-    return this.http.post<{ userMessage: ChatMessage; assistantMessage: ChatMessage; answer?: string }>(
+    return this.http.post<{
+      userMessage: ChatMessage;
+      assistantMessage: ChatMessage;
+      answer?: string;
+    }>(
       `/api/conversations/${id}/messages`,
-      { content }
+      { question: content }
     );
   }
 
@@ -532,7 +537,7 @@ class ApiService {
                     placeholder="Ask something about your notes…"
                     required
                   >
-                  <button class="primary" [disabled]="busy||!question.trim()">
+                  <button class="primary" type="submit" [disabled]="busy||!question.trim()">
                     {{busy?'Thinking…':'Ask →'}}
                   </button>
                 </form>
@@ -1029,4 +1034,3 @@ class AppComponent implements OnInit {
 bootstrapApplication(AppComponent, {
   providers: [provideHttpClient()]
 }).catch(err => console.error(err));
-
