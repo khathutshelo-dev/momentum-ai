@@ -46,7 +46,7 @@ async function callGemini(prompt, structured = false) {
     throw error;
   }
 
-  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
   const body = {
     contents: [{ role: "user", parts: [{ text: prompt }] }],
     generationConfig: {
