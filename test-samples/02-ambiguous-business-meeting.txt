@@ -1,0 +1,2 @@
+CLIENT WEBSITE CHECK-IN
+Need to finish the new website next week. Sam said he would check the API, but later Maria said she thought she was doing the API part. Nobody confirmed who owns it. The client wants an update before the next meeting, maybe Thursday? We should look into payment integration. The checkout bug is still happening. We agreed the landing page copy needs to be shorter. Ask someone to check mobile layout. I think the budget might have changed but no one had the new figure.

@@ -1,0 +1,2 @@
+UNIVERSITY GROUP PROJECT — STUDENT PORTAL
+We met after the database lecture. The student portal needs to be ready for our demo on 18 December 2026. Lerato will update the dashboard layout. Kabelo agreed to review the API endpoints by 16 December 2026. We decided to use PostgreSQL for the project database. I still need to ask the lecturer whether the demo should include the admin page. The login page is working but the password reset flow has not been tested. Next meeting is Friday, but we have not picked a time.
